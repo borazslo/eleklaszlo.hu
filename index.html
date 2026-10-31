@@ -16,7 +16,7 @@ pagination:
 <div class="pagination">
   {% if paginator.previous_page %}
     <a href="{{ paginator.previous_page_path }}" class="previous">
-      Előző
+      Újabbak
     </a>
   {% else %}
     <!-- <span class="previous">Previous</span> -->
@@ -60,7 +60,7 @@ pagination:
   </details>
 
   {% if paginator.next_page %}
-    <a href="{{ paginator.next_page_path }}" class="next">Következő</a>
+    <a href="{{ paginator.next_page_path }}" class="next">Régebbiek</a>
   {% else %}
     <!-- <span class="next">Következő</span> -->
   {% endif %}
